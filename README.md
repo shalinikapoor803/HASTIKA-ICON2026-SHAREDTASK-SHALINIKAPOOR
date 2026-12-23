@@ -14,7 +14,7 @@ The project investigates computationally efficient machine-learning approaches f
 
 Classifies comments as Hate or Non-Hate.
 
-The proposed system combines:
+The proposed system combines :
 - TF-IDF character-level features
 - TF-IDF word-level features
 - Linear Support Vector Machines
