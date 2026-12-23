@@ -87,4 +87,4 @@ Manipal Institute of Technology, Manipal, Manipal Academy of Higher Education, I
 
 ## Acknowledgment
 
-We thank the organizers of HASTIKA @ ICON 2026 for providing the shared-task dataset and evaluation framework.
+I thank the organizers of HASTIKA @ ICON 2026 for providing the shared-task dataset and evaluation framework.
